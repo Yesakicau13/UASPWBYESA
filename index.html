@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Beranda | SWEETORA</title>
+  <link rel="icon" href="assets/icons/logo.svg">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <a class="logo" href="index.html"><img src="assets/icons/logo.svg" alt="">SWEETORA</a>
+    <nav><a href="index.html" class="aktif" aria-current="page">Beranda</a><a href="menu.html">Menu</a><a href="pesanan.html">Keranjang <span id="badge">0</span></a><a href="riwayat.html">Riwayat</a></nav>
+  </header>
+  <main>
+    <section class="hero">
+      <div>
+        <h1>Manisnya pas, dibuat untuk harimu</h1>
+        <p>Cake, pastry, dessert, dan minuman segar. Pilih varian sesukamu, lalu ambil di toko atau minta diantar.</p>
+        <a class="tombol" href="menu.html">Pesan sekarang</a>
+      </div>
+      <div class="hero-gambar">
+        <img src="assets/images/p2.svg" alt="Red Velvet Cake">
+        <img src="assets/images/p9.svg" alt="Matcha Latte">
+      </div>
+    </section>
+    <aside class="promo"><strong>Promo:</strong> diskon 10% otomatis untuk belanja minimal Rp100.000.</aside>
+    <section>
+      <h2>Kategori menu</h2>
+      <div class="kategori">
+        <a href="menu.html?kategori=cake">Cake</a>
+        <a href="menu.html?kategori=pastry">Pastry</a>
+        <a href="menu.html?kategori=dessert">Dessert</a>
+        <a href="menu.html?kategori=minuman">Minuman</a>
+      </div>
+    </section>
+    <section>
+      <h2>Produk unggulan</h2>
+      <div id="unggulan" class="grid"></div>
+    </section>
+  </main>
+  <footer>SWEETORA, dessert dan minuman. Buka setiap hari 10.00–21.00 WIB.</footer>
+  <div id="notif" role="status"></div>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

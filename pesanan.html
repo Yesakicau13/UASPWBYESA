@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Keranjang | SWEETORA</title>
+  <link rel="icon" href="assets/icons/logo.svg">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <a class="logo" href="index.html"><img src="assets/icons/logo.svg" alt="">SWEETORA</a>
+    <nav><a href="index.html">Beranda</a><a href="menu.html">Menu</a><a href="pesanan.html" class="aktif" aria-current="page">Keranjang <span id="badge">0</span></a><a href="riwayat.html">Riwayat</a></nav>
+  </header>
+  <main>
+    <h1>Keranjang dan checkout</h1>
+    <div class="dua-kolom">
+      <section>
+        <div id="keranjang"></div>
+        <div id="ringkasan" class="kotak"></div>
+      </section>
+      <form id="form" class="kotak" novalidate>
+        <h2>Data pemesan</h2>
+        <label for="nama">Nama lengkap</label>
+        <input id="nama" autocomplete="name">
+        <small id="error-nama"></small>
+        <label for="telepon">Nomor telepon</label>
+        <input id="telepon" type="tel" placeholder="08xxxxxxxxxx">
+        <small id="error-telepon"></small>
+        <label for="metode">Metode</label>
+        <select id="metode">
+          <option value="">Pilih metode</option>
+          <option>Ambil di toko</option>
+          <option>Diantar</option>
+        </select>
+        <small id="error-metode"></small>
+        <label for="alamat">Alamat atau keterangan pengambilan</label>
+        <textarea id="alamat" rows="3" placeholder="Alamat lengkap, atau jam pengambilan"></textarea>
+        <small id="error-alamat"></small>
+        <button class="tombol" type="submit">Konfirmasi pesanan</button>
+        <p>Pembayaran dilakukan saat pesanan diterima.</p>
+      </form>
+    </div>
+  </main>
+  <footer>SWEETORA, dessert dan minuman. Buka setiap hari 10.00–21.00 WIB.</footer>
+  <div id="notif" role="status"></div>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+  <script src="js/script.js"></script>
+  <script src="js/pesanan.js"></script>
+</body>
+</html>

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Menu | SWEETORA</title>
+  <link rel="icon" href="assets/icons/logo.svg">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <a class="logo" href="index.html"><img src="assets/icons/logo.svg" alt="">SWEETORA</a>
+    <nav><a href="index.html">Beranda</a><a href="menu.html" class="aktif" aria-current="page">Menu</a><a href="pesanan.html">Keranjang <span id="badge">0</span></a><a href="riwayat.html">Riwayat</a></nav>
+  </header>
+  <main>
+    <h1>Menu kami</h1>
+    <div class="kategori" id="filter">
+      <button data-kategori="semua">Semua</button>
+      <button data-kategori="cake">Cake</button>
+      <button data-kategori="pastry">Pastry</button>
+      <button data-kategori="dessert">Dessert</button>
+      <button data-kategori="minuman">Minuman</button>
+    </div>
+    <label for="cari">Cari produk</label>
+    <input type="search" id="cari" placeholder="Contoh: matcha">
+    <p id="kosong" hidden>Produk tidak ditemukan. Coba kata lain atau pilih Semua.</p>
+    <section id="katalog" class="grid" aria-label="Daftar produk"></section>
+  </main>
+  <footer>SWEETORA, dessert dan minuman. Buka setiap hari 10.00–21.00 WIB.</footer>
+  <div id="notif" role="status"></div>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+  <script src="js/script.js"></script>
+  <script src="js/menu.js"></script>
+</body>
+</html>

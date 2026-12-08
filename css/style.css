@@ -1,0 +1,59 @@
+/* Warna utama */
+:root { --krem:#fff8f0; --pink:#f8d7df; --cokelat:#6b4636; --ungu:#75549a; }
+* { box-sizing: border-box; }
+body { margin:0; background:var(--krem); color:var(--cokelat); font-family:"Trebuchet MS",Verdana,sans-serif; line-height:1.6; }
+h1, h2, h3, .logo { font-family:Georgia,serif; line-height:1.25; }
+img { max-width:100%; display:block; }
+header { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:10px; padding:14px 5%; background:#fff; }
+.logo { display:flex; align-items:center; gap:8px; font-size:1.4rem; }
+.logo img { width:32px; }
+a { color:inherit; text-decoration:none; }
+nav { display:flex; flex-wrap:wrap; gap:6px; }
+nav a { padding:6px 12px; border-radius:20px; }
+nav a:hover, nav a.aktif { background:var(--pink); }
+#badge { background:var(--ungu); color:#fff; border-radius:10px; padding:0 7px; font-size:.8rem; }
+main { max-width:1100px; margin:auto; padding:24px 5%; min-height:70vh; }
+footer { text-align:center; padding:20px; background:var(--pink); }
+
+/* Beranda */
+.hero { display:grid; grid-template-columns:1fr 1fr; gap:24px; align-items:center; background:var(--pink); padding:32px; border-radius:200px 24px 24px 24px; }
+.hero > div:first-child { padding-left:40px; }
+.hero h1 { font-size:2.6rem; margin:0; }
+.hero-gambar { display:grid; grid-template-columns:1fr 1fr; gap:10px; }
+.hero-gambar img { border-radius:100px 100px 12px 12px; height:240px; object-fit:cover; }
+.promo { margin:20px 0; padding:14px; border:2px dashed var(--ungu); border-radius:12px; text-align:center; }
+
+/* Tombol dan form */
+button, input, select, textarea { font:inherit; color:inherit; }
+input, select, textarea { width:100%; padding:9px; border:1px solid #d8bfb0; border-radius:8px; background:#fff; }
+.tombol, .kategori > *, .kecil { display:inline-block; border:0; border-radius:24px; padding:9px 20px; cursor:pointer; background:var(--ungu); color:#fff; }
+.tombol:hover, .kecil:hover { filter:brightness(1.15); }
+.sekunder { background:var(--cokelat); }
+.kategori { display:flex; flex-wrap:wrap; gap:10px; margin-bottom:16px; }
+.kategori > * { background:var(--pink); color:var(--cokelat); }
+.kategori > *:hover, .kategori .aktif { background:var(--ungu); color:#fff; }
+small { display:block; color:#b00020; min-height:1.4em; }
+
+/* Kartu produk */
+.grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(230px,1fr)); gap:20px; margin-top:16px; }
+.kartu { background:#fff; border-radius:18px; overflow:hidden; display:flex; flex-direction:column; box-shadow:0 4px 14px #6b46361a; }
+.isi { padding:14px; display:flex; flex-direction:column; gap:8px; flex:1; }
+.isi h3, .isi p { margin:0; }
+.harga { font-weight:bold; color:var(--ungu); margin-top:auto !important; }
+
+/* Keranjang dan riwayat */
+.dua-kolom { display:grid; grid-template-columns:3fr 2fr; gap:24px; align-items:start; }
+.kotak { background:#fff; padding:18px; border-radius:16px; margin-bottom:14px; }
+.item { display:flex; flex-wrap:wrap; gap:12px; align-items:center; }
+.item img { width:90px; border-radius:10px; }
+.item div { flex:1; min-width:150px; }
+.item input { width:70px; }
+#notif { position:fixed; bottom:20px; right:20px; background:var(--cokelat); color:#fff; padding:12px 18px; border-radius:10px; display:none; }
+
+/* Responsif: tablet dan HP */
+@media (max-width:800px) {
+  .hero, .dua-kolom { grid-template-columns:1fr; }
+  .hero { padding:20px; border-radius:24px; }
+  .hero > div:first-child { padding-left:0; }
+  .hero h1 { font-size:2rem; }
+}
